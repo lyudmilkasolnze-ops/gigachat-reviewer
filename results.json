@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 2,
+    "expected_questions": 2
+  },
+  {
+    "id": 2,
+    "type": "raw",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 1
+  },
+  {
+    "id": 3,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 3,
+    "blockers_count": 3,
+    "expected_questions": 3
+  },
+  {
+    "id": 4,
+    "type": "raw",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 1
+  },
+  {
+    "id": 5,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 2
+  },
+  {
+    "id": 6,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 2,
+    "expected_questions": 1
+  },
+  {
+    "id": 7,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 2
+  },
+  {
+    "id": 8,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 3,
+    "blockers_count": 3,
+    "expected_questions": 1
+  },
+  {
+    "id": 9,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 3,
+    "blockers_count": 2,
+    "expected_questions": 2
+  },
+  {
+    "id": 10,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 3,
+    "blockers_count": 2,
+    "expected_questions": 1
+  },
+  {
+    "id": 11,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 12,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 13,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 14,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 15,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 16,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 17,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 18,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 19,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 20,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 21,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 2,
+    "expected_questions": 2
+  },
+  {
+    "id": 22,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 3
+  },
+  {
+    "id": 23,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 3
+  },
+  {
+    "id": 24,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 3
+  },
+  {
+    "id": 25,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 2,
+    "expected_questions": 3
+  },
+  {
+    "id": 26,
+    "type": "raw",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 1
+  },
+  {
+    "id": 27,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 1
+  },
+  {
+    "id": 28,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 1,
+    "expected_questions": 1
+  },
+  {
+    "id": 29,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 1,
+    "expected_questions": 1
+  },
+  {
+    "id": 30,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 2,
+    "expected_questions": 1
+  },
+  {
+    "id": 31,
+    "type": "raw",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 1
+  },
+  {
+    "id": 32,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 2,
+    "expected_questions": 1
+  },
+  {
+    "id": 33,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 1
+  },
+  {
+    "id": 34,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 2,
+    "expected_questions": 1
+  },
+  {
+    "id": 35,
+    "type": "raw",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 1
+  },
+  {
+    "id": 36,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 37,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 38,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 39,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 40,
+    "type": "gold",
+    "status": "unknown",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 41,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 42,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 43,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 44,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 45,
+    "type": "gold",
+    "status": "ready_for_development",
+    "defects_count": 0,
+    "blockers_count": 0,
+    "expected_questions": 0
+  },
+  {
+    "id": 46,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 2,
+    "blockers_count": 2,
+    "expected_questions": 2
+  },
+  {
+    "id": 47,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 3
+  },
+  {
+    "id": 48,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 3
+  },
+  {
+    "id": 49,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 3,
+    "blockers_count": 3,
+    "expected_questions": 3
+  },
+  {
+    "id": 50,
+    "type": "contradiction",
+    "status": "requires_clarification",
+    "defects_count": 1,
+    "blockers_count": 1,
+    "expected_questions": 3
+  }
+]
